@@ -19,7 +19,7 @@ Per fissare le idee utilizzeremo:
 * sistema di supervisione = browser web con applicazione JavaScript
 
 Uno schema molto sintetico ma altrettanto utile per capire la logica di funzionamento di MQTT è l'immagine seguente:
-
+(fonte: https://micropython-iot-hackathon.readthedocs.io/en/latest/_images/mqtt-example.png)
 ![elementi MQTT](https://micropython-iot-hackathon.readthedocs.io/en/latest/_images/mqtt-example.png)
 
 
