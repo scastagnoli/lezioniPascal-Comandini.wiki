@@ -34,10 +34,10 @@ Suggerisco di usare il seguente contenuto del file index.html per partire:
 ```
 
 Vedremo i seguenti aspetti:
-* il ciclo di vita della pagina
-* menu
-* definizione di pagine (su singolo e file multipli)
-* come interagire con alcune risorse hardware del device di destinazione utilizzando i plugin Cordova
+1. il ciclo di vita della pagina
+2. menu
+3. definizione di pagine (su singolo e file multipli)
+4. come interagire con alcune risorse hardware del device di destinazione utilizzando i plugin Cordova
 
 Per il momento possiamo collegarci a https://onsen.io/ e navigare nella sezione API->JavaScript (Web Components) che raccoglie i controlli che possono essere usati e testati sia online che nella applicazione di esempio indicata prima, utilizzando ad esempio VSCode e il proprio browser predefinito.
 Ad esempio, il codice seguente:
