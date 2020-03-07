@@ -6,7 +6,7 @@ Esistono diversi tutorial sul linguaggio, per il momento ci dedichiamo a quanto 
 ### Informazioni fondamentali su JavaScript e strumenti di sviluppo
 Per essere sicuri di essere allineati riporto di seguito alcuni aspetti del linguaggio e della programmazione JS che dobbiamo condividere per lavorare:
 
-### Creazione di app mobile ibrida con framework Onsen e IDE Monaca
+## Creazione di app mobile ibrida con framework Onsen e IDE Monaca
 Lo scopo è creare una applicazione ibrida utilizzando HTML5, CSS e JS. Esistono ovviamente diverse soluzioni (una rapida ricerca su Internet darà la dimensione delle alternative che abbiamo). La ragione della scelta fatta  dovuta a quanto segue:
 1. non è necessario installare nulla
 2. abbiamo un ambiente online che permette, partendo dal file che possiamo sviluppare in locale, di generare un APK che può essere installato e scaricato sul proprio smartphone.
@@ -94,4 +94,4 @@ Esistono molti più eventi di quelli indicati e alcuni sono propri di un browser
 ### Menu
 ### Definizione di pagine (su singolo e file multipli)
 ### Come interagire con alcune risorse hardware del device di destinazione utilizzando i plugin Cordova
-### Approccio "frontend - backend" con framework dedicati: caso Vue
+## Approccio "frontend - backend" con framework dedicati: caso Vue
