@@ -5,6 +5,29 @@ Esistono diversi tutorial sul linguaggio, per il momento ci dedichiamo a quanto 
 
 ### Informazioni fondamentali su JavaScript e strumenti di sviluppo
 Per essere sicuri di essere allineati riporto di seguito alcuni aspetti del linguaggio e della programmazione JS che dobbiamo condividere per lavorare:
+1. scegliere un editor di testo
+2. creare un file HTML5
+3. utilizzare un contenitore div
+4. definire id e classe CSS per un tag HTML
+5. intercettare eventi del ciclo di vita di una pagina HTML
+6. utilizzandpo JS:
+6.1. accedere a un elemento del DOM (Documenti Object Model)
+6.2. modificare alcune proprietà dell'elemento selezionato
+6.3. accedere a una proprietà di un gruppo di tag (uso di forEach)
+
+Questi elementi sono contenuti in un video:
+
+Inoltre servirà anche conoscere:
+1. uso delle variabili e ambito di visibilità
+2. uso degli oggetti JSON
+3. array di oggetti JSON:
+3.1. creazione
+3.2. lettura
+3.3. aggiornamento
+3.4. cancellazione
+
+Questo secondo gruppo di elementi è contenuto nel seguente video:
+
 
 ## Creazione di app mobile ibrida con framework Onsen e IDE Monaca
 Lo scopo è creare una applicazione ibrida utilizzando HTML5, CSS e JS. Esistono ovviamente diverse soluzioni (una rapida ricerca su Internet darà la dimensione delle alternative che abbiamo). La ragione della scelta fatta  dovuta a quanto segue:
