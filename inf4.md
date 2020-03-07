@@ -90,4 +90,8 @@ Esistono molti più eventi di quelli indicati e alcuni sono propri di un browser
 * `DOMContentLoaded`: attivato quando il DOM è completo (ad esempio le immagini caricate nei tag img non sono state ancora caricate). Diciamo che sono caricati i "contenitori" delle risorse che poi dovranno ancora essere caricate (ecco perchè se la connessione è lenta si vede caricare "lo spazio" che poi occuperà l'immagine e solo in un secondo momento si vedrà l'immagine)
 * `load`: attivato quando le risorse sono state caricate (i tag erano già presenti ma le immagini e le altre risorse non erano ancora caricate)
 * `unload`: attivato quando esco dalla pagina (ad esempio utilizzando un link). Questo evento non può bloccare la navigazione ma se vogliamo chiedere "sei sicuro di uscire" o simili possiamo utilizzare l'evento `beforeunload`
+
+### Menu
+### Definizione di pagine (su singolo e file multipli)
+### Come interagire con alcune risorse hardware del device di destinazione utilizzando i plugin Cordova
 ### Approccio "frontend - backend" con framework dedicati: caso Vue
