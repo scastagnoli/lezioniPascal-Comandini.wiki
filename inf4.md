@@ -14,6 +14,7 @@ Per essere sicuri di essere allineati riporto di seguito alcuni aspetti del ling
 6.1. accedere a un elemento del DOM (Documenti Object Model)
 6.2. modificare alcune proprietà dell'elemento selezionato
 6.3. accedere a una proprietà di un gruppo di tag (uso di forEach)
+7. Minimo accesso alla console del browser (F12) e controllo elementi del DOM 
 
 Questi elementi sono contenuti in un video:
 
