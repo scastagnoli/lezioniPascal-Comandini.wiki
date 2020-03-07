@@ -39,6 +39,7 @@ Vedremo i seguenti aspetti:
 3. definizione di pagine (su singolo e file multipli)
 4. come interagire con alcune risorse hardware del device di destinazione utilizzando i plugin Cordova
 
+### Il ciclo di vita della pagina
 Per il momento possiamo collegarci a https://onsen.io/ e navigare nella sezione API->JavaScript (Web Components) che raccoglie i controlli che possono essere usati e testati sia online che nella applicazione di esempio indicata prima, utilizzando ad esempio VSCode e il proprio browser predefinito.
 Ad esempio, il codice seguente:
 
