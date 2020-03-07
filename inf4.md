@@ -75,7 +75,16 @@ Ad esempio, il codice seguente:
 </body>
 </html>
 ```
-Il realtà l'unico elemento proprio di Onsen in questo esempio è <ons-list>. L'inserimento dell'immagine (<img>) e del link (<a>) servono per mettere in evidenza il funzionamento degli eventi legati al ciclo di vita della pagina HTML  e agli eventi che JS permette di intercettare.
+Il realtà l'unico elemento proprio di Onsen in questo esempio è:
+```
+<ons-list-title>Nome lista</ons-list-title>
+<ons-list>
+  <ons-list-item>Elemento 1</ons-list-item>
+  <ons-list-item>Elemento 2</ons-list-item>
+  <ons-list-item>Elemento 3</ons-list-item>
+</ons-list>
+```
+L'inserimento dell'immagine (`<img>`) e del link (`<a>`) servono per mettere in evidenza il funzionamento degli eventi legati al ciclo di vita della pagina HTML  e agli eventi che JS permette di intercettare.
 Esistono molti più eventi di quelli indicati e alcuni sono propri di un browser, ma almeno per iniziare possiamo considerare quelli indicati:
 * `DOMContentLoaded`: attivato quando il DOM è completo (ad esempio le immagini caricate nei tag img non sono state ancora caricate). Diciamo che sono caricati i "contenitori" delle risorse che poi dovranno ancora essere caricate (ecco perchè se la connessione è lenta si vede caricare "lo spazio" che poi occuperà l'immagine e solo in un secondo momento si vedrà l'immagine)
 * `load`: attivato quando le risorse sono state caricate (i tag erano già presenti ma le immagini e le altre risorse non erano ancora caricate)
