@@ -24,10 +24,10 @@ Inoltre servirà anche conoscere:
 1. uso delle variabili e ambito di visibilità
 2. uso degli oggetti JSON
 3. array di oggetti JSON:
-3.1. creazione
-3.2. lettura
-3.3. aggiornamento
-3.4. cancellazione
+   * creazione
+   * lettura
+   * aggiornamento
+   * cancellazione
 
 Questo secondo gruppo di elementi è contenuto nel seguente video:
 
