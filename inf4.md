@@ -5,20 +5,17 @@ Esistono diversi tutorial sul linguaggio, per il momento ci dedichiamo a quanto 
 
 ### Informazioni fondamentali su JavaScript e strumenti di sviluppo
 Per essere sicuri di essere allineati riporto di seguito alcuni aspetti del linguaggio e della programmazione JS che dobbiamo condividere per lavorare:
-1. scegliere un editor di testo (per VSCode è interessante https://docs.emmet.io/cheat-sheet/)
-2. creare un file HTML5
-***
-
+1. scegliere un editor di testo (es. VSCode)
+2. creare un file HTML5 di base (es. emmet con V SCode: https://docs.emmet.io/cheat-sheet/)
 3. utilizzare un contenitore div
-4. definire id e classe CSS per un tag HTML
-5. intercettare eventi del ciclo di vita di una pagina HTML
-6. utilizzandpo JS:
+4. inserire codice JS e legarne l'esecuzione al verificarsi di un evento del ciclo di vita della pagina HTML
+4. utilizzandpo JS:
    * accedere a un elemento del DOM (Documenti Object Model)
    * modificare alcune proprietà dell'elemento selezionato
    * accedere a una proprietà di un gruppo di tag (uso di forEach)
-7. Minimo accesso alla console del browser (F12) e controllo elementi del DOM 
+6. minimo accesso alla console e al debugger del browser (F12) e controllo elementi del DOM 
 
-Questi elementi sono contenuti in un video:
+Questi elementi sono contenuti nel video js1.mp4 allegato.
 
 Inoltre servirà anche conoscere:
 1. uso delle variabili e ambito di visibilità
