@@ -15,7 +15,7 @@ Per essere sicuri di essere allineati riporto di seguito alcuni aspetti del ling
    * accedere a una proprietà di un gruppo di tag (uso di forEach)
 6. minimo accesso alla console e al debugger del browser (F12) e controllo elementi del DOM 
 
-Questi elementi sono contenuti nel video js1.mp4 allegato.
+Questi elementi sono contenuti nel video **js1.mp4** allegato al repository (pagina principale degli appunti).
 
 Inoltre servirà anche conoscere:
 1. uso delle variabili e ambito di visibilità
